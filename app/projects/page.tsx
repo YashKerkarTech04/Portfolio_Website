@@ -24,7 +24,7 @@ const projects = [
       "Basic database connectivity for managing user and property data",
     ],
     demoUrl: "https://demo-ecommerce.example.com",
-    githubUrl: "https://github.com/yashkerkar/ecommerce-platform",
+    githubUrl: "https://github.com/YashKerkarTech04/RoyalEstateWebsite",
     status: "Completed",
   },
   {
@@ -45,7 +45,7 @@ const projects = [
       "Email notifications after parking lot booking",
     ],
     demoUrl: "https://api-docs.taskmanager.example.com",
-    githubUrl: "https://github.com/yashkerkar/task-api",
+    githubUrl: "https://github.com/YashKerkarTech04/ParkVision-ComputerVision-based-Smart-Parking-System",
     status: "Completed",
   },
   {
@@ -67,7 +67,7 @@ const projects = [
       "Analytics dashboard",
     ],
     demoUrl: "https://cms-demo.example.com",
-    githubUrl: "https://github.com/yashkerkar/flask-cms",
+    githubUrl: "https://github.com/YashKerkarTech04/commai-django-Yash",
     status: "Completed",
   },
   {
@@ -86,7 +86,7 @@ const projects = [
       "Responsive design for accessibility on various devices",
     ],
     demoUrl: "https://chat-demo.example.com",
-    githubUrl: "https://github.com/yashkerkar/realtime-chat",
+    githubUrl: "https://github.com/aijadugar/Strengthening_Agri_Value_Chain_Linkages",
     status: "Completed",
   },
   {
@@ -105,7 +105,7 @@ const projects = [
       "Responsive UI for a smooth user experience",
     ],
     demoUrl: "https://analytics-demo.example.com",
-    githubUrl: "https://github.com/yashkerkar/analytics-dashboard",
+    githubUrl: "https://github.com/YashKerkarTech04/Expense-Tracker",
     status: "Completed",
   },
   {
@@ -126,7 +126,7 @@ const projects = [
       "In-college DEX for token exchange and circulation",
     ],
     demoUrl: null,
-    githubUrl: "https://github.com/yashkerkar/microservices-fintech",
+    githubUrl: "",
     status: "In Progress",
   },
 ]
@@ -146,13 +146,13 @@ export default function ProjectsPage() {
         </div>
 
         {/* Filter Buttons */}
-        <div className="flex flex-wrap justify-center gap-2 mb-8">
+        {/* <div className="flex flex-wrap justify-center gap-2 mb-8">
           {categories.map((category) => (
             <Button key={category} variant="outline" size="sm">
               {category}
             </Button>
           ))}
-        </div>
+        </div> */}
 
         {/* Projects Grid */}
         <div className="grid lg:grid-cols-2 gap-8">
@@ -244,7 +244,7 @@ export default function ProjectsPage() {
         </div>
 
         {/* Call to Action */}
-        <div className="text-center mt-16">
+        {/* <div className="text-center mt-16">
           <Card className="max-w-2xl mx-auto">
             <CardContent className="p-8">
               <h2 className="text-2xl font-bold mb-4">Interested in Working Together?</h2>
@@ -261,7 +261,7 @@ export default function ProjectsPage() {
               </div>
             </CardContent>
           </Card>
-        </div>
+        </div> */}
       </div>
     </div>
   )

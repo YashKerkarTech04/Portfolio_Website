@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Mail, Phone, MapPin, Clock } from "lucide-react"
+import { Mail, Phone, MapPin, Linkedin } from "lucide-react"
 import { useToast } from "@/hooks/use-toast"
 
 export default function ContactPage() {
@@ -67,7 +67,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="phone">Phone Number</Label>
+                  <Label htmlFor="phone">Phone Number <span className="text-muted-foreground">(Optional)</span></Label>
                   <Input id="phone" name="phone" type="tel" />
                 </div>
 
@@ -84,22 +84,6 @@ export default function ContactPage() {
                       <SelectItem value="cms">Content Management System</SelectItem>
                       <SelectItem value="consulting">Consulting</SelectItem>
                       <SelectItem value="other">Other</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="budget">Budget Range</Label>
-                  <Select name="budget">
-                    <SelectTrigger>
-                      <SelectValue placeholder="Select budget range" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="under-5k">Under $5,000</SelectItem>
-                      <SelectItem value="5k-10k">$5,000 - $10,000</SelectItem>
-                      <SelectItem value="10k-25k">$10,000 - $25,000</SelectItem>
-                      <SelectItem value="25k-50k">$25,000 - $50,000</SelectItem>
-                      <SelectItem value="over-50k">Over $50,000</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -151,12 +135,20 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Clock className="h-5 w-5 text-primary" />
+                  <Linkedin className="h-5 w-5 text-primary" />
                   <div>
-                    <p className="font-medium">Response Time</p>
-                    <p className="text-muted-foreground">Within 24 hours</p>
+                    <p className="font-medium">LinkedIn</p>
+                    <a 
+                      href="https://www.linkedin.com/in/yash-k-2220aa262/" 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-muted-foreground hover:underline"
+                    >
+                      linkedin.com/in/yash-k-2220aa262/
+                    </a>
                   </div>
                 </div>
+
               </CardContent>
             </Card>
 
@@ -168,29 +160,26 @@ export default function ContactPage() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-2">
                     <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                    <span>5+ years of experience in Python web development</span>
+                    <span>Strong foundation in front-end development (HTML, CSS, JavaScript)</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                    <span>Proven track record of delivering projects on time</span>
+                    <span>Hands-on experience building full-stack apps using Next.js</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                    <span>Clear communication throughout the project</span>
+                    <span>Quick learner with a passion for solving real-world problems</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                    <span>Post-launch support and maintenance</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0" />
-                    <span>Competitive pricing with no hidden costs</span>
+                    <span>Built and deployed multiple projects on Vercel & GitHub</span>
                   </li>
                 </ul>
               </CardContent>
             </Card>
 
-            <Card>
+
+            {/* <Card>
               <CardHeader>
                 <CardTitle>Availability</CardTitle>
               </CardHeader>
@@ -213,7 +202,7 @@ export default function ContactPage() {
                   </div>
                 </div>
               </CardContent>
-            </Card>
+            </Card> */}
           </div>
         </div>
       </div>
